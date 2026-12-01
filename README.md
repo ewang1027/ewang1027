@@ -1,6 +1,6 @@
 ### hi, i'm ethan
 
-Math + CS student at Penn. Interested in AI/ML, low-level systems, and infrastructure.
+Math student at Penn. Interested in AI/ML and finance
 
 ```console
 $ systemctl status ethan
