@@ -10,7 +10,6 @@ $ systemctl status ethan
        Docs: https://ethwang.com
      CGroup: /ethan.service
              ├─ ai-ml.service                  active (running)
-             ├─ low-level-systems.service      active (running)
              ├─ infrastructure.service         active (running)   docker, deploys
              ├─ competitive-programming.timer  active (waiting)
              └─ pickleball.timer               active (waiting)
